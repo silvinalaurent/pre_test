@@ -1,8 +1,8 @@
 package com.ejemplo;
 
-public class App{
+public class App {
 
-public static void main(String[] args){
+public static void main(String[] args) {
 
 int x=5;
 int Y=10;
